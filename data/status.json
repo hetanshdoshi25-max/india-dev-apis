@@ -1,33 +1,33 @@
 {
- "checked_at": "2026-11-28T13:15:59+00:00",
+ "checked_at": "2026-11-29T13:33:56+00:00",
  "results": {
   "postal-pincode": {
-   "ms": 628,
+   "ms": 289,
    "http": 200,
    "cors": true,
    "state": "up",
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "pincodeapi-in": {
-   "ms": 321,
+   "ms": 690,
    "http": 200,
    "cors": true,
    "state": "up",
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "india-pincode-static": {
-   "ms": 118,
+   "ms": 138,
    "http": 200,
    "cors": true,
    "state": "up",
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   "razorpay-ifsc": {
-   "ms": 615,
+   "ms": 734,
    "http": 200,
    "cors": true,
    "state": "up",
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   }
  }
 }
