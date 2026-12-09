@@ -1,33 +1,33 @@
 {
- "checked_at": "2026-12-08T15:41:13+00:00",
+ "checked_at": "2026-12-09T18:03:18+00:00",
  "results": {
   "postal-pincode": {
-   "ms": 330,
-   "http": 200,
-   "cors": true,
-   "state": "up",
+   "ms": 302,
+   "http": 503,
+   "cors": false,
+   "state": "down",
+   "reason": "HTTP 503",
+   "body": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\"> <HTML><HEAD><TITLE>Service Unavailable</TITLE> <META HTTP-EQUIV=\"Content-Type\" Content=\"text/html; charset=u",
    "last_ok": "2026-12-08"
   },
   "pincodeapi-in": {
-   "ms": 774,
-   "http": 200,
-   "cors": true,
-   "state": "up",
+   "state": "down",
+   "reason": "ConnectionError",
    "last_ok": "2026-12-08"
   },
   "india-pincode-static": {
-   "ms": 40,
+   "ms": 108,
    "http": 200,
    "cors": true,
    "state": "up",
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   },
   "razorpay-ifsc": {
-   "ms": 826,
+   "ms": 739,
    "http": 200,
    "cors": true,
    "state": "up",
-   "last_ok": "2026-12-08"
+   "last_ok": "2026-12-09"
   }
  }
 }
